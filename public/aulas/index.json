@@ -69,7 +69,7 @@
       "dominios": "Segura, Resiliente, Alto desempenho",
       "tempo": "2h30 de teoria + 1h de questões",
       "arquivo": "aulas/aws-06.html",
-      "itens": 32,
+      "itens": 33,
       "etapas": 8
     },
     {
@@ -81,7 +81,7 @@
       "dominios": "Custo otimizado, Segura, Resiliente, Alto desempenho",
       "tempo": "2h30 de teoria + 1h de questões",
       "arquivo": "aulas/aws-07.html",
-      "itens": 34,
+      "itens": 36,
       "etapas": 8
     },
     {
@@ -93,7 +93,7 @@
       "dominios": "Alto desempenho, Resiliente",
       "tempo": "2h de teoria + 50 min de questões",
       "arquivo": "aulas/aws-08.html",
-      "itens": 30,
+      "itens": 31,
       "etapas": 7
     },
     {
@@ -105,7 +105,7 @@
       "dominios": "Alto desempenho, Resiliente, Custo otimizado",
       "tempo": "1h30 de teoria + 50 min de questões",
       "arquivo": "aulas/aws-09.html",
-      "itens": 30,
+      "itens": 31,
       "etapas": 7
     },
     {
@@ -129,7 +129,7 @@
       "dominios": "Resiliente, Alto desempenho, Custo otimizado",
       "tempo": "2h de teoria + 1h de questões",
       "arquivo": "aulas/aws-11.html",
-      "itens": 33,
+      "itens": 35,
       "etapas": 7
     },
     {
@@ -141,7 +141,7 @@
       "dominios": "Alto desempenho, Resiliente, Custo otimizado",
       "tempo": "2h30 de teoria + 1h de questões",
       "arquivo": "aulas/aws-12.html",
-      "itens": 37,
+      "itens": 39,
       "etapas": 8
     },
     {
@@ -153,7 +153,7 @@
       "dominios": "Resiliente, Segura",
       "tempo": "1h de teoria + 40 min de questões",
       "arquivo": "aulas/aws-13.html",
-      "itens": 30,
+      "itens": 31,
       "etapas": 7
     },
     {
