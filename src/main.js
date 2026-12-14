@@ -5,6 +5,7 @@ import { getLessonText } from './lessons.js';
 import { initRevisao, applyReminders } from './revisao.js';
 import { initExtras } from './extras.js';
 import { initPlano } from './plano.js';
+import { initCola } from './cola.js';
 import { initQuest, renderQdia, renderSimulados, renderErros, lessonAnswered, aulaEstudada, itemHTML, bindItem, presetSimAula } from './quest.js';
 
 const FASES=[
@@ -447,6 +448,7 @@ const IC={
  check:'<path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/>',
  x:'<path d="M4 4h16v16H4z"/><path d="M9 9l6 6M15 9l-6 6"/>',
  rev:'<path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/><path d="M12 8v4l3 2"/>',
+ note:'<path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/>',
  cards:'<rect x="3" y="6" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/>',
  chart:'<path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/>',
  map:'<path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/>',
@@ -456,7 +458,7 @@ const IC={
 const NAV=[
  ['Estudo',[['hoje','Hoje','home'],['pomodoro','Pomodoro','timer'],['estudos','Ciclo e tarefas','cycle'],['aulas','Aulas','book']]],
  ['Questões',[['qdia','Questão do dia','sun'],['simulados','Simulados','check'],['erros','Caderno de erros','x']]],
- ['Revisão',[['revisao','Revisar hoje','rev'],['flash','Flashcards','cards']]],
+ ['Revisão',[['revisao','Revisar hoje','rev'],['flash','Flashcards','cards'],['cola','Cola da prova','note']]],
  ['Você',[['plano','Meu plano','map'],['painel','Desempenho','chart','painel'],['conquistas','Conquistas','medal','conquistas'],['config','Configurações','gear']]]
 ];
 const EXT={};
@@ -653,3 +655,4 @@ initQuest(ctx);
 initRevisao(ctx);
 initExtras(ctx);
 initPlano(ctx);
+initCola(ctx);

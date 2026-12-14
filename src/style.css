@@ -382,3 +382,32 @@ button.li:hover{border-color:var(--line)}
 .modal h2{margin:0}
 .modal .btn{width:100%}
 .btn.danger{border-color:var(--bad);color:var(--bad)}
+.cola-bar{display:flex;gap:8px;flex-wrap:wrap;justify-content:space-between}
+.cola-busca{width:100%;font-size:16px;padding:10px 12px}
+.cola-chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+.cola-chips::-webkit-scrollbar{display:none}
+.chip{flex:none;display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:600;padding:6px 12px;border-radius:99px;border:1px solid var(--line);background:var(--surface);color:var(--muted);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--surface2);color:var(--text);border-color:var(--c,var(--acc))}
+.cola-oc{gap:8px;color:var(--muted);cursor:pointer}
+.cola-lista{display:grid;gap:12px}
+.cola-card h3{font-size:17px;line-height:1.35}
+.cola-card p{line-height:1.5}
+.cola-card code{font-size:13px;background:var(--bg);border:1px solid var(--line);border-radius:5px;padding:1px 5px;word-break:break-all}
+.cola-card strong{color:var(--text)}
+.cola-resp{display:grid;gap:8px}
+.cola-nota{background:color-mix(in srgb,var(--warn) 9%,transparent);border-left:3px solid var(--warn);border-radius:6px;padding:8px 10px;display:grid;gap:2px;font-size:15px}
+.cola-nota .k{color:var(--warn)}
+.cola-card.treino:not(.aberto) .cola-resp{display:none}
+.cola-card.treino:not(.aberto) .cola-op .cola-resp{display:block;filter:blur(6px);user-select:none}
+.cola-card.sabido{opacity:.65}
+.cola-sei[aria-pressed=true]{color:var(--ok);border-color:color-mix(in srgb,var(--ok) 45%,transparent)}
+.cola-ops{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.cola-op{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:grid;gap:4px;font-size:15px;line-height:1.45}
+.cola-op strong{color:var(--acc);font-size:15px}
+.cola-sec{display:grid;gap:10px}
+.cola-sec+.cola-sec{margin-top:14px}
+.cola-sec h2{font-size:18px}
+.cola-meta{position:relative;overflow:visible}
+.cola-meta>i{max-width:100%}
+.cola-meta::after{content:"";position:absolute;left:72%;top:-3px;bottom:-3px;width:2px;background:var(--text);opacity:.55;border-radius:2px}
+.cola-extra{margin:-4px 0 2px}
